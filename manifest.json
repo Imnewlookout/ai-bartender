@@ -1,0 +1,9 @@
+{
+  "name": "Olive Bar — AI Visual Bartender",
+  "short_name": "Olive Bar",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0c0e10",
+  "theme_color": "#121417",
+  "description": "A camera-aware bartender assistant with guided recipes and inventory tracking."
+}
